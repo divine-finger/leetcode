@@ -7,8 +7,8 @@ class Solution:
         r = n
         while l < r:
             m = l + (r - l) // 2
-            if not isBadVersion(m):
-                l = m + 1
+            if isBadVersion(m):
+                r=m
             else:
-                r = m
+                l=m+1
         return l
